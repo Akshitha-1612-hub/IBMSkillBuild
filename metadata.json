@@ -1,0 +1,7 @@
+{
+  "name": "Grocery",
+  "description": "A stylish, AI-powered grocery assistant that helps you plan meals, categorize shopping lists, and discover new recipes using Gemini 3.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
